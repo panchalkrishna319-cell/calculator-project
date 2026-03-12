@@ -17,4 +17,4 @@ This is a simple calculator project built using HTML, CSS, and JavaScript.
 This project was created to practice basic web development and JavaScript logic.
 
 ## Author
-Your Name
+Krishna Panchal
